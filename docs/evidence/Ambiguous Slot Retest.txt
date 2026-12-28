@@ -1,0 +1,43 @@
+Agent: What problem are you facing with your appliance?
+Customer: Water purifier is leaking
+Agent: Is there a nearby landmark to help our technician?
+Customer: Near SBI Bank
+Agent: What is your preferred time slot? 9 AM, 11 AM, 2 PM or 4 PM?
+Customer: Come sometime after lunch, maybe
+Agent: Please select a specific slot: 9 AM, 11 AM, 2 PM or 4 PM.
+Customer: Anytime after Lunch
+Agent: Please select a specific slot: 9 AM, 11 AM, 2 PM or 4 PM.
+Customer: I am not sure
+{'ambiguous_slot': True,
+ 'appliance_problem': 'Water purifier is leaking',
+ 'clarification_count': 2,
+ 'customer_question': None,
+ 'do_not_call': False,
+ 'intent': 'confirm',
+ 'landmark': 'Near SBI Bank',
+ 'language': 'en',
+ 'next_action': 'human_handoff',
+ 'preferred_slot': None,
+ 'reason': 'Details remained unclear after two clarification attempts.',
+ 'requires_human': True,
+ 'transcript': [{'message': 'What problem are you facing with your appliance?',
+                 'role': 'agent'},
+                {'message': 'Water purifier is leaking', 'role': 'customer'},
+                {'message': 'Is there a nearby landmark to help our '
+                            'technician?',
+                 'role': 'agent'},
+                {'message': 'Near SBI Bank', 'role': 'customer'},
+                {'message': 'What is your preferred time slot? 9 AM, 11 AM, 2 '
+                            'PM or 4 PM?',
+                 'role': 'agent'},
+                {'message': 'Come sometime after lunch, maybe',
+                 'role': 'customer'},
+                {'message': 'Please select a specific slot: 9 AM, 11 AM, 2 PM '
+                            'or 4 PM.',
+                 'role': 'agent'},
+                {'message': 'Anytime after Lunch', 'role': 'customer'},
+                {'message': 'Please select a specific slot: 9 AM, 11 AM, 2 PM '
+                            'or 4 PM.',
+                 'role': 'agent'},
+                {'message': 'I am not sure', 'role': 'customer'}],
+ 'urgent': False}

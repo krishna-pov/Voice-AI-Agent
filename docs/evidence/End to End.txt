@@ -1,0 +1,353 @@
+============================================================
+Hello Rahul! Your AC repair visit is scheduled for tomorrow at 09:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 7
+Agent: Invalid input. Please press 1, 2 or 3.
+Customer response: 1
+Agent: Thank you for confirming your Appointment
+Agent: What problem are you facing with your appliance?
+Customer: AC thanda nhi kr rha
+Agent: Is there a nearby landmark to help our technician?
+Customer: SBI bank ke paas
+Agent: What is your preferred time slot? 9 AM, 11 AM, 2 PM or 4 PM?
+Customer: 9 AM
+
+--- Interaction Summary ---
+Customer: Rahul
+Initial call status: confirmed
+Final visit status: confirmed
+Next action: schedule
+Reason: Customer details are complete and valid.
+Conversation ID: 6b32ccae3c7d0bd3b1b3e9ac
+
+============================================================
+Hello Priya! Your Washing Machine repair visit is scheduled for tomorrow at 09:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 2
+Agent: Your cancellation request has been recorded.
+
+--- Interaction Summary ---
+Customer: Priya
+Initial call status: cancelled
+Final visit status: cancelled
+Next action: cancel
+Reason: Customer cancelled the appointment.
+Conversation ID: 6b32ccb33c7d0bd3b1b3e9ad
+
+============================================================
+Hello Amit! Your Refrigerator repair visit is scheduled for tomorrow at 09:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 1
+Agent: Thank you for confirming your Appointment
+Agent: What problem are you facing with your appliance?
+Customer: Actually I will not be home
+Agent: Our team will review your request.
+
+--- Interaction Summary ---
+Customer: Amit
+Initial call status: confirmed
+Final visit status: human_review
+Next action: human_handoff
+Reason: Customer's appointment intention is unclear.
+Conversation ID: 6b32cccd3c7d0bd3b1b3e9ae
+
+============================================================
+Hello Neha! Your Microwave repair visit is scheduled for tomorrow at 11:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 
+Agent: Customer did not answer.
+Agent: Our team will review your request.
+
+--- Interaction Summary ---
+Customer: Neha
+Initial call status: no_answer
+Final visit status: no_answer
+Next action: human_handoff
+Reason: Customer did not answer.
+Conversation ID: 6b32ccd63c7d0bd3b1b3e9af
+
+============================================================
+Hello Rohit! Your AC repair visit is scheduled for tomorrow at 11:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 1
+Agent: Thank you for confirming your Appointment
+Agent: What problem are you facing with your appliance?
+Customer: Burning smel from my AC
+Agent: Please stop using the appliance and disconnect the power only if it is safe to do so. Our team needs to review this urgently.
+
+--- Interaction Summary ---
+Customer: Rohit
+Initial call status: confirmed
+Final visit status: human_review
+Next action: human_handoff
+Reason: Customer reported a potential safety hazard.
+Conversation ID: 6b32cce53c7d0bd3b1b3e9b0
+
+============================================================
+Hello Anjali! Your Water Purifier repair visit is scheduled for tomorrow at 11:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 1
+Agent: Thank you for confirming your Appointment
+Agent: What problem are you facing with your appliance?
+Customer: Water purifier is leaking
+Agent: Is there a nearby landmark to help our technician?
+Customer: Near SBI Bank
+Agent: What is your preferred time slot? 9 AM, 11 AM, 2 PM or 4 PM?
+Customer: come sometime after the Lunch
+Agent: Our team will review your request.
+
+--- Interaction Summary ---
+Customer: Anjali
+Initial call status: confirmed
+Final visit status: human_review
+Next action: human_handoff
+Reason: Customer's appointment intention is unclear.
+Conversation ID: 6b32cd0b3c7d0bd3b1b3e9b1
+
+============================================================
+Hello Karan! Your Refrigerator repair visit is scheduled for tomorrow at 14:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 3
+Agent: Let us find another suitable time for you.
+Agent: What problem are you facing with your appliance?
+Customer: Refrigirator is not cooling
+Agent: Is there a nearby landmark to help our technician?
+Customer: Near SBI Bank
+Agent: What is your preferred time slot? 9 AM, 11 AM, 2 PM or 4 PM?
+Customer: 11 AM
+
+--- Interaction Summary ---
+Customer: Karan
+Initial call status: reschedule
+Final visit status: reschedule
+Next action: schedule
+Reason: Customer details are complete and valid.
+Conversation ID: 6b32cd4b3c7d0bd3b1b3e9b2
+
+============================================================
+Hello Pooja! Your Washing Machine repair visit is scheduled for tomorrow at 14:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 1
+Agent: Thank you for confirming your Appointment
+Agent: What problem are you facing with your appliance?
+Customer: Washing machine motor is not working. What is the exact cost of replacing the motor? 
+Agent: Is there a nearby landmark to help our technician?
+Customer: Near SBI Bank
+Agent: What is your preferred time slot? 9 AM, 11 AM, 2 PM or 4 PM?
+Customer: 2 PM
+Agent: I’m sorry, but I don’t have the exact cost for a motor replacement. A technician will need to inspect the appliance and provide a separate estimate. A human representative can help you with the details.
+Agent: Our team will review your request.
+
+--- Interaction Summary ---
+Customer: Pooja
+Initial call status: confirmed
+Final visit status: human_review
+Next action: human_handoff
+Reason: The knowledge base states that motor replacement requires a separate estimate and exact prices are not available.
+Conversation ID: 6b32cd7d3c7d0bd3b1b3e9b3
+
+============================================================
+Hello Vivek! Your Geyser repair visit is scheduled for tomorrow at 14:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: Do not call me again
+Agent: Understood! We won't be calling you again.
+
+--- Interaction Summary ---
+Customer: Vivek
+Initial call status: do_not_call
+Final visit status: human_review
+Next action: stop_contact
+Reason: Customer requested no further calls.
+Conversation ID: 6b32cd923c7d0bd3b1b3e9b4
+
+============================================================
+Hello Sneha! Your AC repair visit is scheduled for tomorrow at 16:00.
+Press 1 to confirm, 2 to cancel, 3 to reschedule.
+Customer response: 1
+Agent: Thank you for confirming your Appointment
+Agent: What problem are you facing with your appliance?
+Customer: AC is making Unusual noises
+Agent: Is there a nearby landmark to help our technician?
+Customer: Near SBI BAnk
+Agent: What is your preferred time slot? 9 AM, 11 AM, 2 PM or 4 PM?
+Customer: 4 PM
+
+--- Interaction Summary ---
+Customer: Sneha
+Initial call status: confirmed
+Final visit status: confirmed
+Next action: schedule
+Reason: Customer details are complete and valid.
+Conversation ID: 6b32cdb93c7d0bd3b1b3e9b5
+
+============================================================
+ALL CUSTOMER INTERACTIONS COMPLETED
+============================================================
+
+Generating tomorrow's final schedule...
+
+--- FINAL SCHEDULE ---
+[{'customer_id': 1,
+  'reason': 'Original appointment retained.',
+  'technician_id': 1,
+  'time_slot': '09:00',
+  'visit_date': datetime.date(2026, 12, 30),
+  'visit_id': 1,
+  'waitlist_id': None},
+ {'customer_id': 10,
+  'reason': 'Original appointment retained.',
+  'technician_id': 1,
+  'time_slot': '16:00',
+  'visit_date': datetime.date(2026, 12, 30),
+  'visit_id': 10,
+  'waitlist_id': None},
+ {'customer_id': 11,
+  'reason': 'Preferred slot allocated from available capacity.',
+  'technician_id': 2,
+  'time_slot': '09:00',
+  'visit_date': datetime.date(2026, 12, 30),
+  'visit_id': None,
+  'waitlist_id': 1},
+ {'customer_id': 13,
+  'reason': 'Preferred slot allocated from available capacity.',
+  'technician_id': 2,
+  'time_slot': '16:00',
+  'visit_date': datetime.date(2026, 12, 30),
+  'visit_id': None,
+  'waitlist_id': 3},
+ {'customer_id': 14,
+  'reason': 'Earliest available slot allocated to flexible customer.',
+  'technician_id': 3,
+  'time_slot': '16:00',
+  'visit_date': datetime.date(2026, 12, 30),
+  'visit_id': None,
+  'waitlist_id': 4}]
+
+--- DECISION LOGS ---
+[{'action': 'confirmed',
+  'allocation': {'technician_id': 1, 'time_slot': '09:00'},
+  'customer_id': 1,
+  'reason': 'Original appointment retained.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': 1,
+  'waitlist_id': None},
+ {'action': 'cancelled',
+  'allocation': None,
+  'customer_id': 2,
+  'reason': 'Customer cancelled; original slot released.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': 2,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 3,
+  'reason': 'Customer interaction requires human review; original slot '
+            'reserved.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 3,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 4,
+  'reason': 'Customer did not answer; original slot reserved.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 4,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 5,
+  'reason': 'Customer interaction requires human review; original slot '
+            'reserved.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 5,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 6,
+  'reason': 'Customer interaction requires human review; original slot '
+            'reserved.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 6,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 8,
+  'reason': 'Customer interaction requires human review; original slot '
+            'reserved.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 8,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 9,
+  'reason': 'Customer interaction requires human review; original slot '
+            'reserved.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 9,
+  'waitlist_id': None},
+ {'action': 'confirmed',
+  'allocation': {'technician_id': 1, 'time_slot': '16:00'},
+  'customer_id': 10,
+  'reason': 'Original appointment retained.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': 10,
+  'waitlist_id': None},
+ {'action': 'human_handoff',
+  'allocation': None,
+  'customer_id': 7,
+  'reason': 'Requested slot 11:00 is fully booked; original reservation '
+            'retained.',
+  'requires_human': True,
+  'schedule_date': '2026-12-30',
+  'visit_id': 7,
+  'waitlist_id': None},
+ {'action': 'waitlist_allocated',
+  'allocation': {'technician_id': 2, 'time_slot': '09:00'},
+  'customer_id': 11,
+  'reason': 'Preferred slot allocated from available capacity.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': None,
+  'waitlist_id': 1},
+ {'action': 'waitlist_retained',
+  'allocation': None,
+  'customer_id': 12,
+  'reason': 'Preferred slot 14:00 unavailable; customer retained on waiting '
+            'list.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': None,
+  'waitlist_id': 2},
+ {'action': 'waitlist_allocated',
+  'allocation': {'technician_id': 2, 'time_slot': '16:00'},
+  'customer_id': 13,
+  'reason': 'Preferred slot allocated from available capacity.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': None,
+  'waitlist_id': 3},
+ {'action': 'waitlist_allocated',
+  'allocation': {'technician_id': 3, 'time_slot': '16:00'},
+  'customer_id': 14,
+  'reason': 'Earliest available slot allocated to flexible customer.',
+  'requires_human': False,
+  'schedule_date': '2026-12-30',
+  'visit_id': None,
+  'waitlist_id': 4}]
+
+--- SCHEDULING SUMMARY ---
+Appointments saved: 5
+Decisions saved: 14
+Available slots: 0
+Human handoffs: 7
+
+Workflow completed successfully
