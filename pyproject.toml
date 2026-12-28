@@ -30,3 +30,7 @@ ai-voice-agent = "ai_voice_agent:main"
 [build-system]
 requires = ["uv_build>=0.12.3,<0.13.0"]
 build-backend = "uv_build"
+
+
+[tool.uv]
+package = false
