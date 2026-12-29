@@ -8,6 +8,14 @@ The system processes 10 existing visits, three technicians and four waitlisted c
 
 The current MVP simulates calls through a CLI. Live telephony, production APIs and an operator dashboard are proposed extensions, not implemented features.
 
+## Demo Video
+
+[Watch the 3-minute project demonstration](https://drive.google.com/file/d/1mwHo1YOiQ9PDAPacfLb4UoZwoCYYTHQY/view?usp=sharing)
+
+The demonstration covers multilingual customer interactions,
+conditional agent routing, RAG-based assistance, human
+handoffs, technician scheduling, and database verification.
+
 ## Features
 
 - Keypad-style confirmation, cancellation and rescheduling.
