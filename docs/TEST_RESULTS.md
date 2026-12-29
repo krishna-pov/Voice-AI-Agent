@@ -40,7 +40,7 @@ The independent Detail Agent retest returned:
 }
 ```
 
-The retest did not modify the original database records. Evidence: [Ambiguous Slot Retest](docs/evidence/Ambiguous%20Slot%20Retest.txt).
+The retest did not modify the original database records. Evidence: [Ambiguous Slot Retest](evidence/Ambiguous%20Slot%20Retest.txt).
 
 ## 4. Scheduling results
 
@@ -92,16 +92,14 @@ Seven original slots remain reserved pending human review (Amit, Neha, Rohit, An
 
 | Evidence | File |
 |---|---|
-| Original end-to-end execution | [End to End Test.txt](docs/evidence/End%20to%20End%20Test.txt) |
-| Corrected TC04 retest | [Ambiguous Slot Retest.txt](docs/evidence/Ambiguous%20Slot%20Retest.txt) |
-| PostgreSQL final schedule | [Final Schedule.png](docs/evidence/Final%20Schedule.png) |
-| Duplicate booking check | [Double Booking.png](docs/evidence/Double%20Booking.png) |
-| Persistent opt-out | [Do not call.png](docs/evidence/Do%20not%20call.png) |
-| MongoDB conversation and extraction | [Transcript and Extracted Details.png](docs/evidence/Transcript%20and%20Extracted%20Details.png) |
-| MongoDB human handoff query | [Human Handoff.png](docs/evidence/Human%20Handoff.png) |
-| Unknown pricing RAG result | [RAG unknown pricing.png](docs/evidence/RAG%20unknown%20pricing.png) |
-| Successful trace | [LangSmith Success.png](docs/evidence/LangSmith%20Success.png) |
-| Failed trace | [LangSmith Failure.png](docs/evidence/LangSmith%20Failure.png) |
+| Original end-to-end execution | [End to End Test.txt](evidence/End%20to%20End.txt) |
+| Corrected TC04 retest | [Ambiguous Slot Retest.txt](evidence/Ambiguous%20Slot%20Retest.txt) |
+| PostgreSQL final schedule | [Final Schedule.png](evidence/Final%20Schedule.png) |
+| Duplicate booking check | [Double Booking.png](evidence/Double%20Booking.png) |
+| Persistent opt-out | [Do not call.png](evidence/Do%20not%20call.png) |
+| MongoDB conversation and extraction | [Transcript and Extracted Details.png](evidence/Transcript%20and%20Extracted%20Details.png) |
+| MongoDB human handoff query | [Human Handoff.png](evidence/Human%20Handoff.png) |
+| Unknown pricing RAG result | [RAG unknown pricing.png](evidence/RAG%20unknown%20pricing.png) |
 
 ## 8. Scope and limitations
 
